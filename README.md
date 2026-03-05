@@ -1,0 +1,2 @@
+# Zhalyn-Komir
+Coal mining
